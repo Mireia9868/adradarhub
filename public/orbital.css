@@ -37,6 +37,7 @@ body { background: var(--bg-0); }
 .mission-bar { min-height: 65px; border-bottom: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; gap: 15px; }
 .mission-bar > span, .technical-label, .mission-index span, .field > span, .mini-label, .radar-caption { font-family: "SFMono-Regular", Consolas, monospace; font-size: 10px; letter-spacing: 1.4px; }
 .mission-bar > span { color: var(--dim); }
+.demo-pill { display: inline-flex; align-items: center; padding: 3px 9px; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent) !important; font-family: "SFMono-Regular", Consolas, monospace; font-size: 10px; letter-spacing: 1.6px; line-height: 1.4; }
 .mission-hero { display: flex; justify-content: space-between; align-items: center; padding: 28px 0 24px; gap: 16px; }
 .query-title h1 { font-size: clamp(32px, 3.8vw, 60px); letter-spacing: -1.7px; font-weight: 850; background: none; color: var(--ink); -webkit-text-fill-color: var(--ink); }
 .query-title p { color: var(--muted); font-size: 13px; letter-spacing: .5px; }

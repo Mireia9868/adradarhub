@@ -11,7 +11,10 @@ function config() {
   const secret = process.env.AUTH_SECRET || "";
   const quotaPerDay = Math.max(1, Number(process.env.DAILY_QUOTA || 10));
   const utcOffset = Number(process.env.QUOTA_UTC_OFFSET || 8); // 默认按 Asia/Shanghai 切日
-  return { url, key, secret, quotaPerDay, utcOffset, enabled: Boolean(url && key && secret) };
+  // Demo 展示模式：默认关闭注册/登录与配额，所有接口免登录放行；Supabase 密钥保留以便日后恢复账号体系。
+  // 需要重新启用账号体系时，将 DEMO_MODE 设为 "false" 即可（无需改代码）。
+  const demoMode = String(process.env.DEMO_MODE || "true").toLowerCase() !== "false";
+  return { url, key, secret, quotaPerDay, utcOffset, enabled: !demoMode && Boolean(url && key && secret) };
 }
 
 function authConfig() {

@@ -60,7 +60,7 @@ const ATR_DICT = {
     "hero.desc":
       "Scan what competitors are running across Meta, Google, Bing, YouTube and TikTok — then turn your own campaign data into the next creative brief.",
     "hero.proof":
-      "5 transparency libraries · US / UK / CA / AU · 10 free pulls a day · No card required",
+      "5 transparency libraries · US / UK / CA / AU · Interactive demo · No login required",
     "hero.sub": "Competitor ad intelligence across five ad libraries",
     "footer.guide": "Ad library guide",
     "footer.sources": "Data sources",
@@ -350,7 +350,7 @@ const ATR_DICT = {
 
     "hero.title": "洞察下一步机会。",
     "hero.desc": "一次扫描拉取 Meta、Google、Bing、YouTube、TikTok 上竞品正在投放的广告，再把你的投放数据变成下一轮素材 Brief。",
-    "hero.proof": "5 个透明度库 · 覆盖 US / UK / CA / AU · 每天 10 次免费 · 不用绑卡",
+    "hero.proof": "5 个透明度库 · 覆盖 US / UK / CA / AU · 交互演示 · 无需登录",
     "hero.sub": "覆盖五个广告库的竞品广告情报",
     "footer.guide": "广告库指南",
     "footer.sources": "数据源",

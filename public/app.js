@@ -269,8 +269,11 @@ async function initAuth() {
     auth.enabled = false;
   }
   renderAuth();
+  if (!auth.enabled) {
+    closeAuthModal();
+    return true;
+  }
   if (resetToken) { setAuthMode("reset"); openAuthModal(); return false; }
-  if (!auth.enabled) return true;
 
   auth.token = localStorage.getItem(TOKEN_KEY) || "";
   if (auth.token && (await fetchMe())) {
